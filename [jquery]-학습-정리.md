@@ -1,7 +1,6 @@
 ## Jquery 학습 내용 정리
-2014년 7월 11일에 학습 리뷰한 내용으로 정리된 jquery 학습 문서 입니다.
+ * 2014년 7월 11일에 학습 리뷰한 내용으로 정리된 jquery 학습 문서 입니다.
 
-***
 
 ### Jquery
 1. 엘리먼트를 선택하는 강력한 방법과
@@ -40,3 +39,6 @@
 
 ### jquery ppt(slider share)
  * http://www.slideshare.net/1Marc/jquery-essentials
+
+### jquery 학습 사이트
+ * 
