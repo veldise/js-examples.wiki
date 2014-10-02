@@ -82,7 +82,7 @@ Node.js의 ```EventEmitter```의 경우에는 ```on```과 함께 ```once```라�
 
 ```$on```으로 등록한 listener를 제거하는 방법은 다음과 같습니다.  
 ```
-var removeListener = scope.$on('some-event', function handler(event) { ... });
+var removeListener = scope.$on('some-event', function(event) { ... });
 ...
 removeListener();
 ```
