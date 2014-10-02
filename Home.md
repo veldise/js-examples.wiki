@@ -2,6 +2,8 @@ Welcome to the js-examples wiki!
 
 ## 코딩
 * [[JavaScript 코딩 노하우]]
+* [[JavaScript 코드 개선 예시]]
+* [[JavaScript 좋지 못한 코딩 예시]]
 
 ## 참고사이트
 ### coffee script
