@@ -70,10 +70,6 @@ function calcRst (data) {
 
 ## AngluarJS
 ### $scope
-#### $watch
-$scope.$watch는 해당 변수의 값을 loop에서 계속 주시하면서  
-값이 변경되었을 경우 지정한 listener 함수를 호출하는 메서드입니다.  
-
 #### $on
 Node.js의 ```EventEmitter```의 경우에는 ```on```과 함께 ```once```라는 메서드를 지원하여  
 지정한 리스너 함수가 한 번만 실행되도록 해줍니다.  
